@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#174b35"><meta name="description" content="Bilingual Tamil-English plant disease screening and traditional botanical knowledge for farmers.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="style.css">
+<title>PhytoSense – Tamil Farmer AI</title>
+</head>
+<body>
+<header class="topbar"><div class="brand"><div class="logo">🌿</div><div><strong>PhytoSense AI</strong><small data-i="tagline">Tamil Traditional Plant Medicine</small></div></div><button id="langBtn" class="lang">தமிழ்</button></header>
+<main>
+<section class="hero"><div class="eyebrow" data-i="eyebrow">SMART FARMING • ROOTED IN TRADITION</div><h1 data-i="heroTitle">A healthier crop starts with one scan.</h1><p data-i="heroText">Check a leaf, understand possible disease, and explore cautious traditional botanical guidance.</p><div class="hero-pills"><span>📷 <span data-i="cameraReady">Camera ready</span></span><span>🌐 Tamil + English</span><span>📱 <span data-i="onDevice">On-device AI</span></span></div></section>
+<section class="panel scan-panel"><div class="section-head"><div><span class="step">01</span><h2 data-i="scanTitle">Scan your plant</h2></div><span class="small-tag" data-i="private">Photo stays on your device</span></div>
+<label class="upload" for="photo"><div class="upload-icon">📸</div><strong data-i="uploadTitle">Take a photo or choose a leaf image</strong><span data-i="uploadHint">For best results: one clear leaf, daylight, plain background.</span><input id="photo" type="file" accept="image/*" capture="environment"></label>
+<img id="preview" class="preview hidden" alt="Selected leaf preview"><div class="actions"><button id="analyze" class="primary" disabled><span>✦</span> <span data-i="analyze">Analyse leaf</span></button><button id="clear" class="secondary" disabled data-i="clear">Clear</button></div><div id="modelStatus" class="status" role="status"><span class="dot"></span><span data-i="modelWait">AI model loads when you start a scan. Internet is needed for the first model download.</span></div>
+<div id="result" class="result hidden" aria-live="polite"></div>
+</section>
+<section class="panel"><div class="section-head"><div><span class="step">02</span><h2 data-i="waterTitle">Watering reminder</h2></div><span class="icon-bubble">💧</span></div><p class="muted" data-i="waterIntro">Set a reminder to check your soil. This app cannot measure soil moisture automatically.</p><div class="water-grid"><label><span data-i="plantName">Plant / crop name</span><input id="cropName" placeholder="e.g. Tomato / தக்காளி"></label><label><span data-i="interval">Remind me every (days)</span><input id="days" type="number" min="1" max="30" value="2"></label></div><div class="actions"><button id="saveWater" class="primary" data-i="saveReminder">Save reminder</button><button id="notify" class="secondary" data-i="enableNotify">Enable notifications</button></div><p id="waterStatus" class="status"></p></section>
+<section class="panel"><div class="section-head"><div><span class="step">03</span><h2 data-i="historyTitle">Recent scans</h2></div><button id="clearHistory" class="text-btn" data-i="clearHistory">Clear history</button></div><div id="history" class="history-empty" data-i="noHistory">Your scan history will appear here on this phone.</div></section>
+<section class="info"><h3 data-i="importantTitle">Important for safe farming</h3><p data-i="importantText">AI results are screening suggestions, not a confirmed diagnosis. This model was trained mainly on PlantVillage images and may be less reliable with field photos, mixed infections, nutrient problems or unfamiliar crops. Traditional plant preparations are not proven cures for every disease. Confirm serious cases with TNAU / your local agricultural officer before spraying or eating treated produce.</p></section>
+</main>
+<footer>PhytoSense AI · <span data-i="footer">Made for Tamil farmers</span> · <a href="README.md">About this project</a></footer>
+<script type="module" src="app.js"></script>
+</body></html>
